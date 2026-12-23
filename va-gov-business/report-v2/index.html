@@ -1,0 +1,610 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>VA·정부 사업 기회 v2</title>
+<meta name="claude:search" content="정부 조달 사업 조사 보고서의 두 번째 판. 첫 판 이후 바뀐 예산·법안·일정, 첫 판이 놓친 지원 제도(멘토-프로테제 합작투자, 대기업 하도급, 자금, 교육), 한국 연계 사업, 아기용품·분유 공공 판로, 직접 조회한 열린 입찰과 수주 금액, 2027년 달력과 다시 매긴 추천 순위를 한국어로 정리한다. 돌 색 바탕에 굵은 괘선 표와 벽돌색 판정 표시를 쓴 문서형 페이지.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700&family=Schibsted+Grotesk:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;
+--bg:light-dark(#e7e4df,#171513);
+--ink:light-dark(#121110,#ece8e2);
+--mute:light-dark(#4b4743,#b3ada5);
+--panel:light-dark(#ffffff,#211f1c);
+--rule:light-dark(#121110,#ece8e2);
+--hair:light-dark(#d3cec6,#3b3733);
+--brick:light-dark(#c8371e,#ff7b5f);
+--brickbg:light-dark(#f7e1da,#3b2019);
+--ok:light-dark(#121110,#ece8e2)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.62 "Schibsted Grotesk","Noto Sans KR",system-ui,sans-serif;overflow-x:clip;word-break:keep-all;overflow-wrap:break-word}
+a{color:inherit;text-decoration-color:var(--brick);text-underline-offset:3px}
+a:hover{color:var(--brick)}
+a:focus-visible{outline:2px solid var(--brick);outline-offset:2px}
+.band{padding-block:clamp(28px,4vw,60px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:1240px;margin:0 auto}
+.white{background:var(--panel)}
+h1,h2,h3{font-weight:700;line-height:1.08;margin:0;letter-spacing:-.01em}
+h1{font-size:clamp(34px,5.4vw,52px)}
+h2{font-size:clamp(26px,3.4vw,36px);margin-bottom:10px;max-width:24em}
+h3{font-size:20px;margin:28px 0 8px;line-height:1.25}
+p{margin:0 0 12px;max-width:68ch}
+.meta{color:var(--mute);font-size:14.5px;margin-bottom:14px}
+.lede{font-size:clamp(17px,1.8vw,19.5px);max-width:62ch;margin-top:16px}
+.lede b{color:var(--brick)}
+.note{color:var(--mute);font-size:14.5px}
+.hero{padding-bottom:clamp(24px,3vw,44px)}
+.top{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,300px);gap:clamp(20px,3vw,40px);margin-top:26px;align-items:start}
+@media(max-width:900px){.top{grid-template-columns:minmax(0,1fr)}}
+.board{background:var(--panel);padding:clamp(14px,2vw,24px)}
+.board caption{text-align:left;font-weight:700;font-size:18px;padding-bottom:10px;caption-side:top}
+table{border-collapse:collapse;width:100%;font-size:15px}
+th{font-weight:700;text-align:left;vertical-align:bottom}
+th,td{padding:9px 10px 9px 0;border-bottom:1px solid var(--hair);vertical-align:top}
+thead th{border-bottom:2px solid var(--rule);font-size:14px;color:var(--mute)}
+tbody tr:last-child td{border-bottom:2px solid var(--rule)}
+table{border-top:2px solid var(--rule)}
+td.v{font-weight:700;white-space:nowrap}
+td.v.now,.now{color:var(--brick)}
+td.k{color:var(--mute);white-space:nowrap;font-size:14px}
+.margin h2{font-size:22px;margin-bottom:12px}
+.margin ol{margin:0;padding-left:1.2em}
+.margin li{margin-bottom:14px}
+.margin li b{display:block}
+.margin .q{border-top:2px solid var(--rule);padding-top:12px;margin-top:6px;font-size:15px}
+nav.links{position:sticky;top:0;z-index:5;background:var(--ink);color:var(--bg)}
+nav.links .scroll{display:flex;gap:6px;padding:8px max(5vw,16px);max-width:none}
+nav.links a{flex:none;color:var(--bg);text-decoration:none;padding:9px 12px;font-size:15px;font-weight:500;min-height:40px;display:inline-flex;align-items:center}
+nav.links a:hover,nav.links a:focus-visible{background:var(--brick);color:#fff;outline:none}
+@media(max-width:900px){nav.links{position:static}}
+.scroll{overflow-x:auto}
+.cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:clamp(16px,2.4vw,32px);margin-top:18px}
+.card{background:var(--panel);padding:18px 20px}
+.band.white .card{background:var(--bg)}
+.card h3{margin-top:0}
+.card ul{margin:6px 0 0;padding-left:1.1em}
+.card li{margin-bottom:6px}
+ul.tight{padding-left:1.1em;max-width:72ch}
+ul.tight li{margin-bottom:7px}
+.steps{list-style:none;margin:18px 0 0;padding:0;border-top:2px solid var(--rule)}
+.steps li{display:grid;grid-template-columns:minmax(0,150px) minmax(0,1fr) minmax(0,1fr);gap:14px;padding:12px 0;border-bottom:1px solid var(--hair)}
+.steps li:last-child{border-bottom:2px solid var(--rule)}
+.steps .d{font-weight:700}
+.steps .i{color:var(--mute)}
+.steps li.hot .d{color:var(--brick)}
+@media(max-width:700px){.steps li{grid-template-columns:minmax(0,1fr);gap:4px}}
+.cal{list-style:none;margin:18px 0 0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,230px),1fr));gap:2px;background:var(--rule);border:2px solid var(--rule)}
+.cal li{background:var(--panel);padding:12px 14px}
+.cal .m{font-weight:700;font-size:20px;display:block;margin-bottom:4px}
+.cal li.hot .m{color:var(--brick)}
+.bars{margin:18px 0 0;border-top:2px solid var(--rule)}
+.bar{padding:12px 0;border-bottom:1px solid var(--hair)}
+.bar:last-child{border-bottom:2px solid var(--rule)}
+.bar .l{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;font-weight:500}
+.bar .l b{white-space:nowrap}
+.bar .t{height:12px;background:var(--hair);margin:7px 0 5px}
+.bar .f{height:100%;background:var(--ink)}
+.bar.hot .f{background:var(--brick)}
+.bar .n{color:var(--mute);font-size:14.5px}
+.pill{display:inline-block;font-size:13px;font-weight:700;padding:1px 8px;border:1.5px solid currentColor;white-space:nowrap}
+.pill.now{color:var(--brick)}
+.big{font-size:clamp(28px,4vw,44px);font-weight:700;line-height:1;display:block}
+.figs{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,190px),1fr));gap:0;border-top:2px solid var(--rule);border-bottom:2px solid var(--rule);margin-top:18px}
+.figs div{padding:14px 14px 14px 0;border-right:1px solid var(--hair)}
+.figs div:last-child{border-right:0}
+.figs span{display:block;color:var(--mute);font-size:14.5px;margin-top:6px}
+.src h3{font-size:17px;margin-top:22px}
+.src ul{padding-left:1.1em;font-size:14.5px;margin:6px 0}
+.src li{margin-bottom:4px;overflow-wrap:anywhere}
+footer{font-size:14px;color:var(--mute)}
+@media(max-width:600px){table{font-size:13.5px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--hair)}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:7.5em;text-align:start;white-space:normal}.stack td::before{content:attr(data-l);float:inline-start;width:7em;margin-inline-start:-7.5em;white-space:normal;color:var(--mute);font-weight:500}.stack td:empty{display:none}.stack tbody tr:last-child td{border:0}.stack tbody tr:last-child{border-bottom:2px solid var(--rule)}}
+@media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important}}
+</style>
+<script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
+</head>
+<body>
+
+<header class="band hero" id="top">
+<div class="wrap">
+<p class="meta">v2 · 2026년 12월 23일 기준 · 11월 9일 v1은 그대로 두고 따로 만든 업그레이드판</p>
+<h1>VA·정부 사업 기회 v2</h1>
+<p class="lede">규칙은 그대로, 대신 날짜가 생겼다. 11월 이후 SDVOSB 인증·소기업 우대·문턱값은 바뀌지 않았지만, 2027년 군 마트 심사 달력과 캘리포니아 기저귀 장터, 2월 18일 끝나는 KOTRA 군 매장 한국관이 새로 잡혔다. v1이 놓친 가장 큰 지렛대는 <b>SBA 멘토-프로테제 합작투자</b>로, 실적·자본·인력 문제를 한 번에 줄인다.</p>
+
+<div class="top">
+<div class="board scroll">
+<table class="stack">
+<caption>v1 이후 달라진 것과 판정</caption>
+<thead><tr><th>구분</th><th>무엇</th><th>언제</th><th>판정</th></tr></thead>
+<tbody>
+<tr><td class="k">새 일정</td><td>커미서리(DeCA) 2027 심사 확정: 분유 2월, 기저귀 5월, 스킨케어 8월, 물티슈 9월</td><td class="k">2027</td><td class="v now">준비 시작</td></tr>
+<tr><td class="k">새 기회</td><td>KOTRA "Shop Korea" 참가 30개사가 미군 매장 정식 등록을 원함. 미국 법인·재고를 가진 입점 파트너가 필요</td><td class="k">~2/18</td><td class="v now">지금</td></tr>
+<tr><td class="k">놓친 것</td><td>SBA 멘토-프로테제 JV: SDVOSB 전용 입찰에 JV로 응찰, 기관이 멘토 실적으로 평가</td><td class="k">승인 105일</td><td class="v now">멘토 탐색</td></tr>
+<tr><td class="k">새 판로</td><td>캘리포니아 주정부 기저귀·물티슈 장터 DiaperTime.com 발표</td><td class="k">2027 초</td><td class="v now">제안</td></tr>
+<tr><td class="k">새 통로</td><td>LA 카운티 통번역 마스터 계약 상시 접수, 한국어 문서 번역·현장 통역 분야</td><td class="k">~2028-09</td><td class="v now">서류 준비</td></tr>
+<tr><td class="k">확인</td><td>캘리포니아 DVBE에는 원산지 규칙이 없음 → 뉴질랜드산 ManuKind도 주·카운티에 판매 가능</td><td class="k">인증 후</td><td class="v">인증 후</td></tr>
+<tr><td class="k">예산</td><td>VA는 1년 치 예산 확정, 국방부 등은 3월 19일까지 임시 예산</td><td class="k">3/19</td><td class="v">VA 먼저</td></tr>
+<tr><td class="k">업데이트</td><td>VA 장애검사(MDE) 위탁 6월 30일까지 연장, 새 계약 봄 수상</td><td class="k">봄</td><td class="v">하도급 접촉</td></tr>
+<tr><td class="k">부결</td><td>FY2027 국방수권법 의회 통과 실패, 새 막사·소상공인 조항 없음</td><td class="k">12/20</td><td class="v">기대 접기</td></tr>
+<tr><td class="k">하향</td><td>VA 재고 실사: 건당 $6천~$4.1만, 기존 업체 강세</td><td class="k">—</td><td class="v">13위로</td></tr>
+<tr><td class="k">막힘</td><td>First 5 새 부모 키트, WIC, Golden State Start 기저귀, DLA 제습기 대량 구매</td><td class="k">—</td><td class="v">버림</td></tr>
+</tbody>
+</table>
+</div>
+
+<aside class="margin">
+<h2>이번 주 할 일</h2>
+<ol>
+<li><b>인증 신청 시작</b>SAM 등록 확인, SBA VetCert(SDVOSB), 캘리포니아 DVBE, LA 카운티 등록. 모두 무료이고 아래 거의 모든 길의 입장권.</li>
+<li><b>KOTRA LA 무역관에 제안</b>Shop Korea 참가사의 미군 매장 정식 입점용 미국 수입·벤더 역할. KOTRA 선정 기준에 "미국 재고·미국 법인"이 있다.</li>
+<li><b>DiaperTime.com에 물티슈 제안</b>운영사 SupplyBank.org에 케이스 단가와 샘플. 판매 시작 전, 상품 구성이 열려 있는 시기.</li>
+</ol>
+<p class="q">답이 필요한 질문 6개는 <a href="#ask">아래</a>에 있습니다. 답에 따라 인증 경로가 갈립니다.</p>
+</aside>
+</div>
+</div>
+</header>
+
+<nav class="links" aria-label="섹션">
+<div class="scroll">
+<a href="#fix">정정</a><a href="#news">바뀐 것</a><a href="#levers">놓친 것</a><a href="#korea">한국 연계</a><a href="#baby">아기용품·분유</a><a href="#open">공고·데이터</a><a href="#cal">2027 달력</a><a href="#rank">순위</a><a href="#drop">버린 것</a><a href="#ask">질문</a><a href="#src">출처</a>
+</div>
+</nav>
+
+<section class="band white" id="fix">
+<div class="wrap">
+<h2>v1 정정: 날짜와 전제 아홉 가지가 바뀌었다</h2>
+<p class="note">v1 문서는 수정하지 않았습니다. 아래가 v1 내용을 대체합니다.</p>
+<div class="scroll">
+<table class="stack">
+<thead><tr><th>v1에 쓴 내용</th><th>12월 23일 확인 결과</th><th>영향</th></tr></thead>
+<tbody>
+<tr><td>VA 장애 판정 검사(MDE) 위탁 2026-12-31 만료, 최대 6개월 연장 가능</td><td>연장 확정: 현 주문 2027-06-30까지. 새 공모 36C10X27R0001 제안 1월 첫 주, 봄 수상, 7월 1일 착수. 6개 서비스 그룹, 그룹당 2~4개 업체 (Leidos CEO 발언 보도, QTC 주문 기록)</td><td>Leidos/QTC·Maximus/VES 하도급 접촉은 지금부터 수상 전까지</td></tr>
+<tr><td>VA 커뮤니티 케어(CCN) 차세대 최대 $7,000억 재경쟁 예정</td><td>5개 지역 → 동·서 2개 지역으로 재편, 제안 마감 2026-03-16. 8월 수상 보도(Optum·TriWest·Humana·Wellpoint)는 확인 못 함</td><td>결론 같음: 직접 참여 불가, 하도급만</td></tr>
+<tr><td>SB/DVBE Option 상한 $35만 상향 법안 통과 미확인</td><td>SB 1044는 2026-08-13 하원 세출위 보류로 폐기 (법안 추적 사이트 기준, 주 의회 원문 확인 필요)</td><td>2027년에도 물품·서비스 $249,999.99, 공공공사 $484,000</td></tr>
+<tr><td>커미서리 기저귀 심사 2027년(미정)</td><td>2027년 5월 확정, 분유 2월·스킨케어 8월·물티슈 9월 (원문 확인)</td><td>아래 달력대로 유통사·브로커 준비</td></tr>
+<tr><td>남가주 VA 병원 린넨 계약 2027-01-03 만료, 재입찰 예상</td><td>12월 23일 SAM에 재공고 없음</td><td>연장 가능성. 롱비치 VISN 22 계약실에 후속 일정 문의</td></tr>
+<tr><td>(가정) 커미서리는 브로커가 필요하다</td><td>DeCA FAQ: 유통사·브로커 선택은 공급자 재량. 단 DeCA는 미국 내 배송망이 없어 유통사는 사실상 필요</td><td>브로커 없이 직접 제안 가능</td></tr>
+<tr><td>(확인 과제) 한국은 국방부 Buy American의 "적격 국가"인가</td><td>아님. 무역협정법(TAA) 지정국일 뿐</td><td>국방부 $10만 미만 구매에서 한국산 50% 가격 가산</td></tr>
+<tr><td>(v1 3위) VA 약국·장비 재고 실사</td><td>약국 실사 건당 $6천~$4.1만, PICS 등 기존 업체 다수. 로마린다 계약 2027-12-22까지(옵션 2029)</td><td>13위로 하향, 재경쟁 시점 노리기</td></tr>
+<tr><td>(v1 4위) 막사 제습기</td><td>포트 스튜어트 400대 입찰 결과: 조지아 소기업이 $69,500(대당 약 $174)에 수주</td><td>소액·저가 경쟁, 8위로 하향</td></tr>
+</tbody>
+</table>
+</div>
+</div>
+</section>
+
+<section class="band" id="news">
+<div class="wrap">
+<h2>11월 9일 이후: 국방수권법은 실패, VA 예산은 확정, 군 마트 달력은 공개</h2>
+<p>연방 소상공인 규칙(VetCert, Rule of Two, 비제조업체 규칙)은 11월 1일~12월 23일 관보에 변경이 없었습니다. AAFES·NEXCOM·MCX 신규 공급자 제도도 새 발표가 없어 RangeMe 경로 그대로입니다.</p>
+<ol class="steps">
+<li><span class="d">2026-09-18 (v1이 놓침)</span><span>FAR 전면 개정 공식 제안 규칙 발표(파트 8·12·13·15·38·44·51 등). 소상공인 파트 19는 미발표</span><span class="i">Rule of Two 그대로</span></li>
+<li><span class="d">2026-10-01</span><span>SBA FY2027 수수료: 재향군인 소유 기업의 SBA Express 대출 선수수료 $0 (2027-09-30 승인분까지)</span><span class="i">재고 자금 한도대출을 싸게 열 기간</span></li>
+<li><span class="d">2026-11-02</span><span>FDA 분유 영양소 기준 개정안(Operation Stork Speed 1차): 요오드·비타민 A·D·망간, 라벨 IU→µg, 3년 유예 제안. 의견 마감 2027-03-02</span><span class="i">Formuland 의견서 기회. 외국 분유 새 수입 경로는 없음</span></li>
+<li><span class="d">2026-11-16</span><span>SBA 보증보험 보증 간소화 최종 규칙</span><span class="i">시설·공사형 입찰 때 본드가 쉬워짐</span></li>
+<li class="hot"><span class="d">2026-12-12</span><span>임시 예산 2027-03-19까지 + VA·군 건설 1년 치 확정: VA 재량 $1,442억, 커뮤니티 케어 $340억, 전자의무기록 $41억. VA의 중국산 직·간접 구매 금지(요약 기준). 외부 검사의 면허 특례 2027-10-01까지</span><span class="i">VA는 연중 정상 구매 → 3월까지 VA 우선. 국방부는 3/19 뒤 셧다운 위험. VA 납품품 중국산 부품 점검(조문 확인 필요)</span></li>
+<li class="hot"><span class="d">2026-12-15</span><span>DeCA 공지 27-09: 2027 카테고리 심사 일정</span><span class="i">ManuKind·Formuland 일정 확정</span></li>
+<li><span class="d">2026-12-16</span><span>하원, FY2027 국방수권법 205대 216 부결 (12/10, 12/15 절차 표결도 실패)</span><span class="i">새 막사·소상공인 조항 없음</span></li>
+<li class="hot"><span class="d">2026-12-16</span><span>캘리포니아 DiaperTime.com 발표: SupplyBank.org 운영, 주 보건접근정보국 협력, 기저귀 1~7호·물티슈부터, 시중가 대비 최대 56% 저렴 주장, 2027년 초 판매. 주정부는 22개월 운영비 최대 $50만만 지원</span><span class="i">새 판로 후보</span></li>
+<li><span class="d">2026-12-20</span><span>상원 절차 표결 56대 42로 실패(60표 필요). 65년 만에 처음 국방수권법이 막힘</span><span class="i">FY2026 법(곰팡이 지침 등)만 유효</span></li>
+<li><span class="d">2026-12-22</span><span>SBIR 상업화 성과 기준 개정</span><span class="i">해당 없음</span></li>
+<li><span class="d">2027-01-01</span><span>캘리포니아 SB 122: SaaS 등 디지털 상품 과세(주정부 회의 요약 기준, 세무 당국 확인 필요). DGS 입찰 선언서에 하청 DVBE 실질 기능(CUF) 인증 추가</span><span class="i">주정부 소프트웨어 가격에 세금 반영, 명의 대여 구조는 더 어려워짐</span></li>
+<li><span class="d">2026년 중</span><span>관세 체계 변경: IEEPA 관세 무효(2월) → 섹션 122(7/24 만료) → 섹션 301. 한국산 최저 합산 12.5% 등 (로펌 자료, 7월 기준)</span><span class="i">뉴질랜드산 포함 현재 세율로 수입 원가 재계산</span></li>
+</ol>
+</div>
+</section>
+
+<section class="band white" id="levers">
+<div class="wrap">
+<h2>놓친 지렛대: 멘토-프로테제 합작투자가 실적 문제를 푼다</h2>
+<p>v1은 인증과 입찰만 다뤘습니다. 실적 없는 신생 SDVOSB가 실제로 이기는 방법은 승인된 멘토와의 합작투자(JV), 대기업 하도급, 그리고 미리 깔아둔 자금·보험입니다.</p>
+
+<h3>SBA 멘토-프로테제 + 합작투자</h3>
+<div class="scroll">
+<table class="stack">
+<thead><tr><th>항목</th><th>내용</th></tr></thead>
+<tbody>
+<tr><td>무엇</td><td>대기업 포함 어느 영리기업이든 멘토가 될 수 있음. 멘토는 지분 최대 40% 투자, 대출, 보증보험 지원, 하도급 제공 가능</td></tr>
+<tr><td>JV 효과</td><td>SBA 승인 멘토와의 JV는 계열사로 묶이지 않음. 프로테제가 SDVOSB 인증·소기업이면 JV가 SDVOSB 전용 입찰에 응찰 (13 CFR 125.9(d), 128.402(b)(2))</td></tr>
+<tr><td>실적</td><td>기관은 파트너 각각의 실적을 보고, 멘토 실적에 기댈 수 있으며, 프로테제에게 전체 기준을 요구할 수 없음 (125.8(e)(1), 128.402(f))</td></tr>
+<tr><td>JV 조건</td><td>SDVOSB가 관리 파트너. JV 책임자는 SDVOSB 직원. 별도 법인이면 SDVOSB 지분 51% 이상. 전용 은행 계좌. 프로테제가 JV 작업 40% 이상 직접 수행. 서비스 하도급 제한 50% 준수. SAM에 SDVOSB JV로 표시</td></tr>
+<tr><td>자격</td><td>주 업종코드에서 소기업. 다른 업종은 유사 경험이나 "논리적 확장" 필요. 예: 아기 물티슈·기저귀 → 성인 요실금용품·언더패드</td></tr>
+<tr><td>한도</td><td>프로테제는 멘토 1명, 멘토는 프로테제 최대 3명. 협약 최대 6년, 평생 12년. 연례 보고, JV 분기 재무 보고</td></tr>
+<tr><td>절차</td><td>멘토는 직접 찾아야 함(SBA는 중매하지 않음) → 두 회사 SBA 온라인 교육 → 협약서 → certify.sba.gov 신청 → 검토 15일 + 처리 90일</td></tr>
+<tr><td>함정</td><td>관리자·직원 공유는 계열 판정. 혼자 응찰하고 큰 하청이 핵심 일을 다 하면 "표면상 하도급" 규칙 위반. 부실한 JV 협약서는 규모 이의에서 패소. 2025-06-04 125.8 개정 내용 미확인</td></tr>
+<tr><td>다른 제도</td><td>VA 자체 멘토-프로테제는 폐지(VAAR 819.71 "Reserved"). 국방부 제도는 멘토가 신청해 비용을 보전받는 구조로 프로테제에게 셋어사이드 혜택 없음</td></tr>
+<tr><td>멘토 후보 유형</td><td>의료 소모품 유통사(언더패드·침대 패드), 시설·청소 서비스, 세탁·린넨, 물류·택배 업체 — v1의 침대패드·린넨·택배 기회와 연결</td></tr>
+</tbody>
+</table>
+</div>
+
+<div class="cols">
+<div class="card">
+<h3>대기업 하도급</h3>
+<ul>
+<li>$90만(건설 $200만) 넘는 계약을 가진 대기업은 SDVOSB 하도급 목표 계획서 필수(FAR 19.702). VA 소상공인 하도급 목표 17%</li>
+<li>확인된 창구: Maximus Federal(VES), Leidos(QTC) 공급자 포털, UnitedHealth/Optum(환자 정보 취급 시 HITRUST)</li>
+<li>2025년 이후 "공급자 다양성" 프로그램이 많이 줄어듦 → 연방 소상공인 연락관(SBLO)에게 직접</li>
+<li>내가 원청일 때 다른 SDVOSB에 맡긴 일은 50% 직접 수행에 포함(13 CFR 125.6(c))</li>
+<li>MDE 수상 전(봄)이 팀 구성 적기. 맡을 만한 일: 한국어 통번역, 검사 장소 물류, 재향군인 연락 (수요는 회사별 확인)</li>
+</ul>
+</div>
+<div class="card">
+<h3>자금</h3>
+<ul>
+<li>SBA Express: 재향군인 소유 기업 선수수료 $0 (FY2027 승인분), 한도 최대 $50만(은행 확인)</li>
+<li>CalCAP SB: 주 재무부의 은행 손실 준비금, 최대 $500만 대출·한도 → 거래 은행에 등록 요청</li>
+<li>IBank 보증·Jump Start: 7개 지역 금융개발공사 경유</li>
+<li>채권 양도(FAR 32.802): $1,000 이상 정부 대금을 금융기관 1곳에 양도 → 팩토링의 근거. 고리 현금선지급(MCA)은 피하기</li>
+<li>VR&amp;E 자영업 트랙은 교육·면허·장비 지원이지 운영자금이 아님</li>
+<li>SBA는 창업 보조금이 없음. "보조금 수수료"는 사기. SAM·VetCert는 무료</li>
+</ul>
+</div>
+<div class="card">
+<h3>교육과 보험</h3>
+<ul>
+<li>VIP(Veteran Institute for Procurement) 무료, SBA 지원 2027-08-31까지. 2027년 GROW 2·4월, START 5월(확인 필요)</li>
+<li>Boots to Business Reboot, IVMF 창업 부트캠프·Veteran EDGE(매출 $10만+), APEX Accelerators 무료 상담</li>
+<li>SBA 보증보험 보증: 연방 $1,400만까지, 수수료 0.729%, 입찰 본드 무수수료</li>
+<li>연방 시설 작업 최소 보험(FAR 28.307-2): 고용주배상 $10만, 일반배상 건당 $50만, 자동차 인당 $20만·건당 $50만</li>
+</ul>
+</div>
+</div>
+
+<div class="cols">
+<div class="card">
+<h3>군 병원 경로(DLA 의료 DAPA): 낮음</h3>
+<p>군 병원 물티슈·언더패드는 DLA 프라임 벤더(Cardinal Health, Owens &amp; Minor) 경유 주문입니다. 등재하려면 유통·가격 협정(DAPA)과 프라임 벤더 카탈로그가 필요합니다. 시장이 작고(아래 막대) 대형 브랜드 중심입니다.</p>
+</div>
+<div class="card">
+<h3>VA 공급 스케줄 65 II A: 낮음</h3>
+<p>물티슈가 범위에 들고 상시 접수하며, 뉴질랜드는 2015년부터 TAA 지정국입니다. 그러나 VA 재향군인 전용 주문에는 VAAR 852.219-76이 붙어 미국 소기업 제조품이 필요합니다. NZ산 ManuKind는 SDVOSB 이점 없이 Sage·Medline과 경쟁합니다.</p>
+</div>
+<div class="card">
+<h3>캘리포니아 DVBE: 원산지 제한 없음</h3>
+<p>DVBE에는 비제조업체 규칙이 없고 "실질적 기능(CUF)"만 봅니다: 소유권, 재고, 직접 배송. NZ산 ManuKind도 인증 후 주(DVBE 2곳 견적, $249,999.99까지)와 LA 카운티(15% 우대)에 팔 수 있습니다. 드롭십 중개는 불가.</p>
+</div>
+<div class="card">
+<h3>재난 대비 등록부</h3>
+<p>캘리포니아 DGS SB/DVBE 긴급 등록부(인증·24시간 대응), SAM 재난대응 등록부, 재난지역 지역 업체 한정 입찰(스태퍼드법 §307), Cal OES 기업운영센터, 적십자 공급자 등록. 2025년 LA 산불 때 현물 기부는 약 1주 만에 포화됐습니다.</p>
+</div>
+</div>
+</div>
+</section>
+
+<section class="band" id="korea">
+<div class="wrap">
+<h2>한국 연계는 군 매장, 연방 스케줄, 한국어 서비스에서만 통한다</h2>
+<p>SDVOSB 전용 물품 입찰에서는 미국 소기업 제조품이 필요해 한국산이 도움이 안 됩니다. 국방부 소액 구매에서도 불리합니다. 이점이 나는 곳은 재판매(군 매장), TAA가 적용되는 GSA·VA 스케줄, 그리고 원산지 규칙이 없는 서비스입니다.</p>
+
+<div class="scroll">
+<table class="stack">
+<thead><tr><th>구매 유형</th><th>한국산 취급</th></tr></thead>
+<tbody>
+<tr><td>GSA MAS·VA FSS (모든 주문에 TAA)</td><td><span class="now">가능.</span> 중국·베트남·말레이시아산은 불가 → 한국산 이점</td></tr>
+<tr><td>민간 기관 $10만 이상 (한미 FTA 기준액)</td><td>Buy American 가격 가산 없음</td></tr>
+<tr><td>민간 기관 $10만 미만</td><td>미국산과 경쟁하면 가격 가산</td></tr>
+<tr><td>국방부 $10만 이상, TAA 대상 품목</td><td>지정국 제품으로 인정</td></tr>
+<tr><td>국방부 $10만 미만</td><td>"비적격" 외국산, 50% 가격 가산 (한국은 DFARS 적격 국가 아님)</td></tr>
+<tr><td>국방부 섬유·식품 $35만 초과</td><td>베리 수정안: 불가</td></tr>
+<tr><td>SDVOSB 전용 물품, 소기업 전용 $35만 초과</td><td>비제조업체 규칙: 미국 소기업 제조품 필요</td></tr>
+<tr><td>소기업 전용 물품 $1.5만~$35만</td><td>비제조업체 규칙 면제(Buy American·TAA는 적용)</td></tr>
+<tr><td>군 마트(AAFES·DeCA) 재판매</td><td><span class="now">원산지 제약 거의 없음</span></td></tr>
+<tr><td>해외(주한미군)</td><td>소상공인 우대는 임의 적용. 실제로는 현지 업체 수주가 많음</td></tr>
+</tbody>
+</table>
+</div>
+<p class="note" style="margin-top:10px">원산지는 브랜드가 아니라 "실질적 변형"이 일어난 공장 기준입니다. 한국 브랜드의 중국·베트남 공장 제품은 한국산이 아닙니다. 2026년 주한미군 Area IV는 막사 제습기 1,620대를 한국 업체 SUP-A에서 대당 약 $274(보증 포함, 9곳 응찰)에 샀습니다.</p>
+
+<h3>확인한 한국 쪽 프로그램</h3>
+<div class="cols">
+<div class="card">
+<h3>KOTRA "Shop Korea in AAFES" <span class="pill now">가장 좋은 입구</span></h3>
+<ul>
+<li>LA 공군기지(엘세군도) Exchange 매장 앞, 네바다 넬리스 공군기지</li>
+<li>2026-08-19~2027-02-18, 30개사, 기업당 ₩800만</li>
+<li>KOTRA가 수출입·통관(DDP) 진행, 요청 시 수입자(IOR) 대행</li>
+<li>목적: 인지도 + "미군 매장 정식 등록" 레퍼런스</li>
+<li>선정 평가 항목: 미국 내 재고, 미국 현지 법인</li>
+<li>선호: 상온 스낵, 뷰티, 생활소비재</li>
+</ul>
+<p class="note">KOTRA 공고 원문 확인. 2024년 8월 15개사로 시작.</p>
+</div>
+<div class="card">
+<h3>조달청 G-PASS</h3>
+<ul>
+<li>GSA MAS 등록 시 B등급, MAS 납품 실적 시 A등급 가점 → 한국 기업이 MAS 파트너를 찾을 동기</li>
+<li>2026년 "수출 파트너" 집중 지원 트랙 신설</li>
+<li>2027년 1차 모집 12/21~1/15 보도(확인 필요). 미국 회사가 파트너가 될 수 있는지는 미확인</li>
+<li>선례: 한국 EDGC가 미국 파트너 YTS Global을 통해 VA FSS로 $100만 주문</li>
+</ul>
+</div>
+<div class="card">
+<h3>행사와 지역 동맹</h3>
+<ul>
+<li>조달청-주한미군 공동 산업의 날(2025-04 서울): 411 계약지원여단, 극동공병단, DLA 인도태평양, 주한 NAF 계약실</li>
+<li>GPPM 2026(서울 11월): 378개사, 주한미군과 LA의 PACE가 설명</li>
+<li>PACE: LA의 MBDA 비즈니스 센터·ProcureLA, 한국어 지원</li>
+<li>커미서리 아시안 푸드 진열도에 농심·삼양·팔도·광천김. 중간 브랜드가 빈자리</li>
+</ul>
+</div>
+</div>
+
+<h3>사업 모델 순위</h3>
+<ol class="steps">
+<li class="hot"><span class="d">1. Shop Korea → 정식 입점</span><span>참가사의 미국 수입·벤더 오브 레코드가 되어 AAFES 정식 등록, 이후 NEXCOM·MCX·DeCA로. 재판매라 원산지·NMR 장벽 없음</span><span class="i">KOTRA LA 연락 → Exchange 공급자 등록 → 5~10개 제품(FDA 등록, 화장품 MoCRA, 영어 라벨, EDI) → 군 채널 독점 계약(최소 물량·해지 조항) → 잘 팔리면 DeCA 신상품 양식 40-15</span></li>
+<li><span class="d">2. 한국산 MAS·FSS 리셀러</span><span>중국산이 막히는 품목: 보안 영상(NDAA 889조 + TAA), 의료기기·소모품, 가전</span><span class="i">G-PASS 기업 문의 → 제품별 원산지 서류 → MAS 신청(업력 2년 등 요건 확인)</span></li>
+<li><span class="d">3. 한국어 서비스</span><span>서비스는 NMR이 없어 SDVOSB 이점이 그대로 적용. 주한미군 "초청 계약자"는 미국 법인·미국 거주 직원만 가능 → 미국 원청의 한국어 연락관 자리</span><span class="i">SAM "Korean" 저장 검색, GSA SIN 541930, LA 카운티 ODITS, NAVFAC 극동 한국어 번역 IDIQ(확인 필요)</span></li>
+</ol>
+<p class="note" style="margin-top:12px">함정: 정부 계약 성공 수수료는 진정한 대리인·직원만 허용(FAR 3.4), 수수료보다 사서 되파는 마진이 안전. 리베이트 금지, FCPA·청탁금지법. 가전은 UL/ETL·FCC·DOE, 아동용품은 CPSC. KOTRA도 수입자 대행을 하므로 가치는 유통·입점·재고에서 나와야 함.</p>
+</div>
+</section>
+
+<section class="band white" id="baby">
+<div class="wrap">
+<h2>아기용품·분유: 공공 판로 대부분은 막혀 있고, 군 마트·DVBE·DiaperTime이 남는다</h2>
+
+<div class="scroll">
+<table class="stack">
+<thead><tr><th>채널</th><th>실제 구조</th><th>판정</th></tr></thead>
+<tbody>
+<tr><td>커미서리 2027 심사</td><td>심사 약 30일 전 공지. 매장당 월 6개 미만 판매 품목은 자동 삭제. 심사 주기 밖 신제품 제안 가능</td><td class="v now">높음</td></tr>
+<tr><td>주·카운티 DVBE 판매</td><td>원산지 제한 없음, CUF 충족. 카운티 보건·사회복지 프로그램, 쉼터, First 5 LA 계약자</td><td class="v now">높음 (인증 후)</td></tr>
+<tr><td>DiaperTime.com</td><td>SupplyBank.org 운영 저가 장터, 2027년 초 판매, 조달 방식 비공개. 이익보다 노출</td><td class="v">중간</td></tr>
+<tr><td>VA 베이비 샤워</td><td>그레이터 LA 연례 행사, 로마린다 VA 90여 가족(기부 창구 909-825-7084 내선 6011)</td><td class="v">기부·노출</td></tr>
+<tr><td>재난 등록부</td><td>DGS 긴급 등록부, SAM 재난대응 등록부, 적십자</td><td class="v">인증 후</td></tr>
+<tr><td>First 5 LA Welcome Baby</td><td>14개 병원, 병원 계약자 운영. 현재 키트 구성 미확인</td><td class="v">낮음</td></tr>
+<tr><td>군 병원·VA FSS</td><td>프라임 벤더 경유, 셋어사이드는 미국 제조품 필요</td><td class="v">낮음</td></tr>
+<tr><td>Golden State Start</td><td>Baby2Baby 비경쟁 계약, 공동 라벨 기저귀. 203개 분만 병원 중 91곳 참여 진행</td><td class="v">막힘</td></tr>
+<tr><td>First 5 새 부모 키트</td><td>교육 자료만(부모 가이드·그림책·토트백)</td><td class="v">막힘</td></tr>
+<tr><td>WIC·CalWORKs</td><td>WIC은 식품만, 캘리포니아 계약 분유 Mead Johnson·Abbott. CalWORKs는 현금 월 $30</td><td class="v">막힘</td></tr>
+</tbody>
+</table>
+</div>
+
+<h3>커미서리 2027 심사표 (DeCA 공지 27-09)</h3>
+<div class="scroll">
+<table class="stack">
+<thead><tr><th>카테고리</th><th>심사 월</th><th>캡틴(기존 1위)</th><th>밸리데이터(경쟁 브로커)</th></tr></thead>
+<tbody>
+<tr><td><b>분유</b></td><td class="now"><b>2027년 2월</b></td><td>Abbott / Advantage</td><td>EURPAC</td></tr>
+<tr><td><b>기저귀</b></td><td class="now"><b>2027년 5월</b></td><td>P&amp;G / Acosta</td><td>OSCWEBCO</td></tr>
+<tr><td>이유식·주스</td><td>2027년 6월</td><td>Gerber / Acosta</td><td>Elite Foods</td></tr>
+<tr><td><b>스킨케어</b></td><td class="now"><b>2027년 8월</b></td><td>Kenvue / S&amp;K</td><td>EURPAC</td></tr>
+<tr><td><b>물티슈</b></td><td class="now"><b>2027년 9월</b></td><td>Kimberly-Clark / OSCWEBCO</td><td>S&amp;K</td></tr>
+<tr><td>어린이 건강</td><td>2027년 9월</td><td>S&amp;K</td><td>Advantage</td></tr>
+</tbody>
+</table>
+</div>
+<p class="note" style="margin-top:10px">캡틴은 기존 대형 브랜드 편입니다. 새 브랜드는 밸리데이터 브로커나 직접 제안이 현실적입니다.</p>
+
+<div class="cols">
+<div class="card">
+<h3>분유(Formuland): 확인된 사실</h3>
+<ul>
+<li>FDA 외국 분유 임시 허용은 2025-10-18에 연장 없이 종료</li>
+<li>Kendamil·Bubs는 2025-07-15까지 정식 제출(최종 상태 미확인), HiPP·Holle는 FDA 적합 증거 없음</li>
+<li><b>커미서리 유럽 지역 분유 진열도(2026-04-20)에 Kendamil Classic 28.2oz</b>가 Similac·Enfamil 옆에 있음(원문 확인) → FDA 적합 유럽 분유는 군 마트 진입 가능</li>
+<li>다만 Kendamil은 자체 미국 유통이 있어, Formuland 자리는 브랜드 계약에 달림</li>
+</ul>
+</div>
+<div class="card">
+<h3>분유: 할 일과 함정</h3>
+<ul>
+<li>2월 분유 심사(공지 1월 중순 예상): FDA 적합 브랜드의 미국 유통권이 없으면 이번 주기는 건너뛰기</li>
+<li>FDA 영양소 개정안 의견서(3/2 마감)로 유럽 분유 기준에 대한 업계 목소리</li>
+<li>FDA 비적합 분유는 WIC·커미서리·VA·병원 어디에도 못 들어감</li>
+<li>개인 수입 허용은 상업 재판매를 덮지 않음 → FDA 전문 변호사 확인</li>
+</ul>
+</div>
+</div>
+</div>
+</section>
+
+<section class="band" id="open">
+<div class="wrap">
+<h2>12월 23일 직접 조회: 열린 공고 중 지금 움직일 것은 셋</h2>
+<div class="figs">
+<div><span class="big">1,306</span><span>SAM 진행 중 공고 (키워드 51개)</span></div>
+<div><span class="big">106</span><span>제목 일치 (항공기·무기 부품 제외)</span></div>
+<div><span class="big">190</span><span>캘리포니아 수행, 마감 전</span></div>
+<div><span class="big now">0</span><span>제목에 기저귀·아기·한국어가 든 열린 연방 공고</span></div>
+</div>
+
+<h3>관련 공고</h3>
+<div class="scroll">
+<table class="stack">
+<thead><tr><th>마감</th><th>공고</th><th>기관·장소</th><th>대상</th><th>판정</th></tr></thead>
+<tbody>
+<tr><td>상시 ~2028-09-11</td><td><a href="https://lacobids.lacounty.gov">통번역 마스터 계약 ODITS (ITS-I10800-S)</a></td><td>LA 카운티 내부서비스국</td><td>자격 충족 업체 전부</td><td class="v now">지금 준비</td></tr>
+<tr><td>2027-01-06 12:00 PT</td><td><a href="https://sam.gov/opp/21effed17ce34c11907e3eab44f41352/view">구급함 보충 서비스 3곳, 일괄 (N6426727Q4015)</a></td><td>해군 수상전센터, 캘리포니아 노코</td><td>소기업</td><td class="v now">검토</td></tr>
+<tr><td>2027-01-06</td><td><a href="https://sam.gov/opp/ecf28172584948deaa8eb9e727346b7c/view">재사용 섬유·세탁 품목(세탁백·타월·수건) 수요조사 (36C24E27Q0019)</a></td><td>VA 의료 소모품 프라임 벤더(MSPV), 전국</td><td>미정</td><td class="v">제조사와 응답</td></tr>
+<tr><td>2026-12-28</td><td>Covered California 전화 통역 제안서 (v1에서 발견)</td><td>캘리포니아 주정부</td><td>주정부</td><td class="v">파트너로, 재확인</td></tr>
+<tr><td>2027-01-05</td><td><a href="https://sam.gov/opp/2a210a9a33304ea7beae39411c583725/view">막사 세탁기·건조기 정비 5년 정보요청</a></td><td>해병대 콴티코, 버지니아</td><td>소기업</td><td class="v">동향 참고</td></tr>
+<tr><td>2026-12-24</td><td><a href="https://sam.gov/opp/d87fa138e1134d04af0c5c8bdf6ab175/view">청소 물티슈, 브랜드명·공인 리셀러만</a></td><td>NASA, 플로리다</td><td>소기업</td><td class="v">패턴 참고</td></tr>
+<tr><td>2027-01-04</td><td><a href="https://sam.gov/opp/0696c0d457ce4aa9b7c38f535f044038/view">세탁·드라이클리닝</a></td><td>육군 포트 고든, 조지아</td><td>소기업</td><td class="v">패스(공장 필요)</td></tr>
+<tr><td>2027-01-06</td><td><a href="https://sam.gov/opp/a6a594e992294bbdb59c2fdf00a6f4c9/view">린넨 세탁</a></td><td>VA 밸리 코스탈 벤드, 텍사스</td><td>SDVOSB</td><td class="v">패스 또는 JV</td></tr>
+<tr><td>2027-01-15·16</td><td><a href="https://sam.gov/opp/b3033ad099754c50ab4f59b7dd91db4e/view">제습기 대량 구매 71대 + 옵션</a></td><td>DLA Troop Support</td><td>제한 없음</td><td class="v">불가(Munters 지정)</td></tr>
+<tr><td>2027-01-21</td><td><a href="https://sam.gov/opp/473609ca35d14148948b02b2ca353f93/view">NEXCOM 서부 물류창고 임대</a></td><td>해군, 캘리포니아</td><td>—</td><td class="v">참고</td></tr>
+<tr><td>상시 ~2028-11-11</td><td><a href="https://sam.gov/opp/a1a8b4e8f72a45af801d8d9f755d4a4c/view">통번역 BPA (N0017424SN0031)</a></td><td>해군 인디언헤드, 메릴랜드</td><td>소기업</td><td class="v">부적합(수화 필수)</td></tr>
+</tbody>
+</table>
+</div>
+
+<div class="cols">
+<div class="card">
+<h3>LA 카운티 통번역 마스터 계약 (원문 확인)</h3>
+<ul>
+<li>상시 접수, 마감 2028-09-11. 담당 ISD_ODITS@isd.lacounty.gov, (562) 359-2275</li>
+<li>6개 분야 중 전화·화상 통역은 카운티 핵심 언어 전부를 24시간 제공해야 해서 무리. <b>맞는 분야: 문서 번역(한국어), 현장 구두 통역</b></li>
+<li>최소 자격 충족 + 계약 조건 예외 없이 수락 + 보험 요건 → 누구나 자격 업체(QC)</li>
+<li>5년 + 2년 옵션 2회. 작업량 보장 없음, 부서가 직접 요청. 고정 단가 제출</li>
+<li>제출물: 자격 진술서, 준수 인증서, 보험 증명, 면허 증명, 계약 관리 양식</li>
+</ul>
+</div>
+<div class="card">
+<h3>노코 구급함 보충 서비스</h3>
+<p>LA에서 차로 1시간 거리, 소기업 전용, 서비스 업종(561990)이라 비제조업체 규칙이 걸리지 않습니다. 금액은 작겠지만 첫 연방 실적이 될 수 있습니다. 요구서에서 구급함 수, 보충 주기, 품목 목록을 보고 마진을 계산한 뒤 결정하세요. SAM 등록이 살아 있어야 응찰 가능합니다.</p>
+</div>
+<div class="card">
+<h3>VA 섬유 수요조사</h3>
+<p>VA 전국 MSPV용 세탁백·타월·수건 수요조사입니다. 응답이 셋어사이드 결정에 영향을 줍니다. 비제조업체 규칙 때문에 미국 소기업 제조사가 있어야 의미가 있어, v1의 LA 봉제·직물 공장 연결과 묶어 응답하는 경우에만 권합니다.</p>
+</div>
+</div>
+
+<h3>수주 금액으로 본 시장 크기 (USAspending)</h3>
+<div class="bars">
+<div class="bar"><div class="l"><span>VA 장비 재고 실사, VISN 20 연간 최대</span><b>$46.4만</b></div><div class="t"><div class="f" style="width:100%"></div></div><div class="n">Strategic Solutions International이 해마다 수주. 기존 업체 고정</div></div>
+<div class="bar hot"><div class="l"><span>주한미군 Area IV 막사 제습기 1,620대 (2026-06)</span><b>$44.3만</b></div><div class="t"><div class="f" style="width:95.5%"></div></div><div class="n">한국 SUP-A, 9곳 응찰, 보증 포함 대당 약 $274. 해외 기지는 현지 업체</div></div>
+<div class="bar"><div class="l"><span>언더패드, DLA 상위 100건 합 (FY25~26)</span><b>$18.9만</b></div><div class="t"><div class="f" style="width:40.8%"></div></div><div class="n">Cardinal Health 등 프라임 벤더 경유</div></div>
+<div class="bar"><div class="l"><span>아기 물티슈, DLA 상위 100건 합 (FY25~26)</span><b>$11.7만</b></div><div class="t"><div class="f" style="width:25.3%"></div></div><div class="n">PDI, Pampers Aqua Pure, Seventh Generation. 기저귀 직접 구매는 사실상 없음</div></div>
+<div class="bar"><div class="l"><span>포트 스튜어트 3사단 막사 제습기 400대 (2026-10)</span><b>$6.95만</b></div><div class="t"><div class="f" style="width:15%"></div></div><div class="n">조지아 소기업 Hermez Communications, 대당 약 $174</div></div>
+<div class="bar"><div class="l"><span>VA 약국 재고 실사, 건당 최대</span><b>$4.1만</b></div><div class="t"><div class="f" style="width:8.9%"></div></div><div class="n">건당 $6천~$4.1만, PICS 다수. 로마린다 2027-12까지</div></div>
+</div>
+<p class="note" style="margin-top:10px">남가주 VA 병원 린넨 IDIQ(Grand Strategy LLC, 소기업 전용, 2곳 응찰)는 2027-01-03 종료인데 재공고가 보이지 않습니다. 보건복지부의 기저귀 배포 시범사업 연구 계약(Westat, 2026-12, $176만)은 이어지고 있습니다.</p>
+</div>
+</section>
+
+<section class="band white" id="cal">
+<div class="wrap">
+<h2>2027년 달력: 1월에 세 가지, 2월에 두 가지가 겹친다</h2>
+<ul class="cal">
+<li class="hot"><span class="m">1월</span>첫 주 MDE 제안 마감 → Maximus·Leidos 연락관 접촉. 1/6 노코 구급함·VA 섬유 수요조사. 1/15 조달청 G-PASS 1차 마감(확인 필요). 중순 커미서리 분유 심사 공지 예상</li>
+<li class="hot"><span class="m">2월</span>커미서리 분유 심사. 2/18 KOTRA Shop Korea 종료 → 정식 입점 파트너 수요</li>
+<li><span class="m">3월</span>3/2 FDA 분유 영양소 의견 마감. 3/19 연방 임시 예산 종료, 셧다운 위험(VA는 1년 치 확보)</li>
+<li><span class="m">4월</span>ManuKind 기저귀 유통사·브로커 확보(5월 심사 공지 전). 1월에 멘토를 정했다면 멘토-프로테제 승인 시기</li>
+<li><span class="m">5월</span>커미서리 기저귀 심사. VIP START(확인 필요)</li>
+<li><span class="m">6월</span>6/30 현 MDE 주문 종료</li>
+<li><span class="m">7월</span>7/1 새 MDE 계약 착수</li>
+<li><span class="m">8월</span>커미서리 스킨케어 심사. ManuKind 물티슈 준비 완료. 8/31 VIP의 SBA 지원 끝</li>
+<li class="hot"><span class="m">9월</span>커미서리 물티슈 심사. 9/30 SBA Express 재향군인 선수수료 $0 기간 끝</li>
+<li><span class="m">10월</span>10/1 VA 외부 검사의 면허 특례 종료</li>
+<li><span class="m">12월</span>12/22 로마린다 VA 약국 실사 계약 기본 기간 끝(옵션 가능)</li>
+</ul>
+</div>
+</section>
+
+<section class="band" id="rank">
+<div class="wrap">
+<h2>다시 매긴 추천 순위: 인증이 1위로, 재고 실사는 13위로</h2>
+<div class="scroll">
+<table class="stack">
+<thead><tr><th>#</th><th>기회</th><th>v1 대비</th><th>상태</th><th>다음 행동</th></tr></thead>
+<tbody>
+<tr><td>1</td><td><b>인증 기반</b>: SAM + VetCert + 캘리포니아 DVBE + LA 카운티 등록</td><td>2위 → 1위</td><td><span class="pill now">지금</span></td><td>멘토-프로테제, DVBE 판매, 긴급 등록부 모두 인증이 전제</td></tr>
+<tr><td>2</td><td><b>ManuKind 군 마트 2027 일정</b>: Exchange(RangeMe) + 커미서리 기저귀 5월·물티슈 9월</td><td>1위 구체화</td><td><span class="pill now">지금</span></td><td>4월까지 유통사·밸리데이터 브로커, 월 6개 이상 팔릴 품목 선정</td></tr>
+<tr><td>3</td><td><b>KOTRA Shop Korea 참가사 정식 입점 파트너</b></td><td>새 항목</td><td><span class="pill now">지금</span></td><td>2/18 전에 KOTRA LA 연락, 5~10개 제품 선별</td></tr>
+<tr><td>4</td><td><b>SBA 멘토-프로테제 JV</b></td><td>새 항목</td><td><span class="pill">인증 후</span></td><td>멘토 후보 3곳(의료 소모품 유통, 시설 서비스) 지금 연락</td></tr>
+<tr><td>5</td><td><b>한국어 통번역</b>: LA 카운티 ODITS + SAM "Korean" 알림 + Covered California 파트너</td><td>5위, 경로 확정</td><td><span class="pill now">지금</span></td><td>보험·면허 준비 후 자격 진술서 제출</td></tr>
+<tr><td>6</td><td><b>DiaperTime.com 물티슈 공급</b></td><td>새 항목</td><td><span class="pill now">지금</span></td><td>SupplyBank.org에 케이스 단가·샘플</td></tr>
+<tr><td>7</td><td><b>주·카운티 DVBE 판매</b> (NZ산 가능)</td><td>새 통찰</td><td><span class="pill">인증 후</span></td><td>카운티 보건·사회복지·쉼터 구매 담당 목록</td></tr>
+<tr><td>8</td><td>막사 습기 키트 (TAA 적합 한국산 포함)</td><td>4위 → 8위</td><td><span class="pill">지금(소액)</span></td><td>$10만 이상 TAA 건만 한국산, 소액 건은 가격 경쟁</td></tr>
+<tr><td>9</td><td>대기업 하도급 (MDE 재경쟁 팀, VA 17% 목표)</td><td>새 항목</td><td><span class="pill now">지금</span></td><td>Maximus·Leidos 포털 등록, 연락관 이메일</td></tr>
+<tr><td>10</td><td>GSA MAS·VA FSS 한국산 리셀러</td><td>새 항목</td><td><span class="pill">협력 필요</span></td><td>조달청 G-PASS 기업 문의, 업력 요건 확인</td></tr>
+<tr><td>11</td><td>LA 의류 공장 × DLA 피복 + VA 섬유 수요조사</td><td>10위 + 새 공고</td><td><span class="pill">협력 필요</span></td><td>1/6 수요조사에 제조사와 응답</td></tr>
+<tr><td>12</td><td>첫 실적용 소액 서비스 (노코 구급함 등)</td><td>새 항목</td><td><span class="pill">지금(소액)</span></td><td>요구서 확인 후 1/6 응찰 여부 결정</td></tr>
+<tr><td>13</td><td>VA 약국·장비 재고 실사</td><td>3위 → 13위</td><td><span class="pill">재경쟁 대기</span></td><td>로마린다 2027-12, 북가주 일정 추적</td></tr>
+</tbody>
+</table>
+</div>
+<p class="note" style="margin-top:10px">v1의 나머지(캘리포니아 재향군인 요양원 창고, 통신 회선 감사, VA 여성용품 디스펜서, 막사 세탁기 정비, DLA HCP·DIBBS 소액, VA SDVOSB 서비스·유통, 보훈상담관 AI 도구)는 새 근거가 없어 v1 판단을 유지합니다.</p>
+</div>
+</section>
+
+<section class="band white" id="drop">
+<div class="wrap">
+<h2>버리거나 낮춘 것</h2>
+<div class="scroll">
+<table class="stack">
+<thead><tr><th>항목</th><th>이유</th></tr></thead>
+<tbody>
+<tr><td>FY2027 국방수권법 새 조항에 기대는 계획</td><td>의회 부결, 법이 아님</td></tr>
+<tr><td>First 5 새 부모 키트, Golden State Start 기저귀</td><td>교육 자료만 / Baby2Baby 비경쟁 계약</td></tr>
+<tr><td>WIC·CalWORKs</td><td>식품만·분유 계약 고정 / 현금 지원</td></tr>
+<tr><td>DLA 제습기 대량 구매</td><td>승인 출처 Munters만</td></tr>
+<tr><td>VA FSS·군 병원으로 ManuKind</td><td>셋어사이드는 미국 제조품 필요, 프라임 벤더 경유 시장은 작음</td></tr>
+<tr><td>VA 자체 멘토-프로테제</td><td>폐지됨, SBA 제도 사용</td></tr>
+<tr><td>SB/DVBE Option $35만 상향 기대</td><td>법안 폐기</td></tr>
+<tr><td>정부 판매 성과보수 대행, 유료 "보조금" 업체</td><td>FAR 3.4 위험 / 사기 신호</td></tr>
+<tr><td>통번역 BPA(인디언헤드), 세탁 공장형 입찰</td><td>수화·세탁 공장 등 없는 역량 필요</td></tr>
+</tbody>
+</table>
+</div>
+</div>
+</section>
+
+<section class="band" id="ask">
+<div class="wrap">
+<h2>답이 필요한 질문 여섯 가지</h2>
+<div class="cols">
+<div class="card"><h3>1. 회사 형태와 지분</h3><p>ManuKind·Formuland 운영 회사는 LLC인가요, 주식회사인가요? 지분은 몇 %이고 다른 주주가 있나요? DVBE는 LLC면 100% 상이군인 소유, 주식회사면 51%.</p></div>
+<div class="card"><h3>2. 풀타임 여부</h3><p>그 회사에서 풀타임으로 일하시나요? SBA는 정상 영업시간 풀타임 경영을 요구합니다.</p></div>
+<div class="card"><h3>3. 장애 등급과 TDIU</h3><p>VA 장애등급이 10% 이상인가요? 개인실업수당(TDIU)을 받나요? DVBE는 10% 이상, TDIU는 사업 소득에 따라 위험합니다.</p></div>
+<div class="card"><h3>4. 카운티와 예산</h3><p>어느 카운티에 사시나요? 초기 재고·샘플 예산은 얼마인가요? LA 카운티면 15% 우대.</p></div>
+<div class="card"><h3>5. 새 질문: FDA 적합 분유</h3><p>Formuland가 파는 분유 중 FDA 적합 제품(예: Kendamil)이 있고, 그 브랜드의 미국 유통 계약이 있나요? 2월 커미서리 분유 심사 참여 여부가 여기서 갈립니다.</p></div>
+<div class="card"><h3>6. 새 질문: 미국 재고와 EDI</h3><p>ManuKind는 미국 내 재고·창고가 있고 EDI 주문을 받을 수 있나요? Exchange·커미서리·Shop Korea 파트너 모두의 전제입니다.</p></div>
+</div>
+</div>
+</section>
+
+<section class="band white src" id="src">
+<div class="wrap">
+<h2>출처</h2>
+<p class="note">2026-12-23 조회. "원문 확인"은 PDF·공고 원문을 직접 받아 확인한 것, "확인 필요"는 보도·2차 자료만 있는 것입니다. 전체 목록과 마크다운 원본은 저장소의 upgrade-2026-12.md에 있습니다.</p>
+<div class="cols">
+<div>
+<h3>정책·예산</h3>
+<ul>
+<li><a href="https://appropriations.house.gov/sites/evo-subsites/republicans-appropriations.house.gov/files/evo-media-document/section-by-section-fy27-cr2-final.pdf">하원 세출위 임시예산 조문 요약 (3/19)</a></li>
+<li><a href="https://appropriations.house.gov/sites/evo-subsites/republicans-appropriations.house.gov/files/evo-media-document/final-fy27-milcon-va-cr-summary.pdf">하원 세출위 군건설·VA 요약</a></li>
+<li><a href="https://www.meritalk.com/articles/house-rejects-fy-2027-ndaa-senate-path-remains-uncertain/">MeriTalk: 하원 NDAA 부결</a>, <a href="https://rollcall.com/2026/12/17/ndaa-is-knocked-down-again-in-the-house">Roll Call</a></li>
+<li><a href="https://www.dailypolitical.com/2026/12/07/leidos-ceo-sees-orders-picking-up-as-veterans-health-contract-faces-2027-reset.html">MDE 재경쟁 일정 보도</a>, <a href="https://www.highergov.com/contract/36C10X22D0007-36C10X27N0007/">QTC 주문 기록</a></li>
+<li><a href="https://www.militarytimes.com/veterans/2025/12/15/va-to-reorganize-community-care-contracts-reducing-regions-to-2/">CCN 2개 지역 재편</a></li>
+<li><a href="https://www.federalregister.gov/documents/2026/11/16/2026-23225/surety-bond-guarantee-program-streamlining-and-modernizing">SBA 보증보험 규칙</a></li>
+<li><a href="https://www.federalregister.gov/documents/2026/09/18/2026-19162/federal-acquisition-regulation-revolutionary-far-overhaul-parts-8-12-13-15-38-44-and-51">FAR 전면 개정 제안</a></li>
+<li><a href="https://www.dgs.ca.gov/-/media/Divisions/PD/PTCS/PAU/PART/PART-Recap-Final-81326.pdf">캘리포니아 DGS 회의 요약 (SB 122, CUF)</a></li>
+<li><a href="https://www.morganlewis.com/pubs/2026/07/us-administration-rebuilds-global-tariff-program-under-section-301">관세 체계 (Morgan Lewis)</a></li>
+</ul>
+</div>
+<div>
+<h3>군 마트·분유·아기용품</h3>
+<ul>
+<li><a href="https://corp.commissaries.com/sites/default/files/2026-12/NTT_27-09_FY27_Category_Review_Schedule.pdf">DeCA 공지 27-09 (원문 확인)</a></li>
+<li><a href="https://corp.commissaries.com/node/1910">DeCA FAQ (브로커)</a></li>
+<li><a href="https://corp.commissaries.com/sites/default/files/2026-06/00450_BABY_FORMULA_8FT_EU_04.20.26.pdf">DeCA 유럽 분유 진열도 (원문 확인)</a></li>
+<li><a href="https://edsource.org/updates/california-launches-new-marketplace-to-cut-the-cost-of-diapers-and-baby-essentials">DiaperTime.com 발표 (EdSource)</a>, <a href="https://www.gov.ca.gov/2026/12/16/california-launches-new-online-marketplace-to-cut-the-cost-of-diapers-and-baby-essentials-for-families/">주지사실</a></li>
+<li><a href="https://hcai.ca.gov/golden-state-start-contract/">Golden State Start 계약</a></li>
+<li><a href="https://apps.ccfc.ca.gov/KitForNewParents/Info/About">First 5 새 부모 키트</a></li>
+<li><a href="https://www.fda.gov/food/infant-formula-homepage/operation-stork-speed">FDA Operation Stork Speed</a>, <a href="https://www.govinfo.gov/content/pkg/FR-2026-10-14/html/2026-20980.htm">집행 유예 종료</a></li>
+<li><a href="https://www.cdph.ca.gov/Programs/CFH/DWICSN/CDPH%20Document%20Library/HealthCareProviders/HCP-Contract-Formula-Letter-2025.pdf">캘리포니아 WIC 계약 분유</a></li>
+<li><a href="https://www.va.gov/loma-linda-health-care/news-releases/va-loma-linda-hosts-drive-thru-baby-shower-and-resource-fair-may-13/">VA 로마린다 베이비 샤워</a></li>
+</ul>
+</div>
+<div>
+<h3>지렛대·한국 연계</h3>
+<ul>
+<li><a href="https://www.sba.gov/federal-contracting/contracting-assistance-programs/sba-mentor-protege-program">SBA 멘토-프로테제</a>, <a href="https://www.ecfr.gov/current/title-13/section-125.9">13 CFR 125.9</a>, <a href="https://www.ecfr.gov/current/title-13/section-128.402">128.402</a></li>
+<li><a href="https://www.sba.gov/federal-contracting/contracting-guide/prime-subcontracting">SBA 대기업 하도급</a>, <a href="https://maximus.com/federal-government/small-business-and-strategic-partnership-office">Maximus</a>, <a href="https://supplier-portal.leidos.com">Leidos</a></li>
+<li><a href="https://www.sba.gov/document/information-notice-5000-881797-fy-2027-7a-program-fees">SBA FY2027 수수료</a>, <a href="https://www.treasurer.ca.gov/cpcfa/calcap/sb">CalCAP</a></li>
+<li><a href="https://nationalvip.org">VIP</a>, <a href="https://www.sba.gov/funding-programs/surety-bonds">SBA 보증보험</a></li>
+<li><a href="https://www.dla.mil/TroopSupport/Medical/Working-with-Medical">DLA 의료</a>, <a href="https://department.va.gov/procurement-acquisition-and-logistics/national-acquisition-center/federal-supply-schedule-service/">VA FSS</a></li>
+<li><a href="https://www.dgs.ca.gov/PD/Resources/Page-Content/Procurement-Division-Resources-List-Folder/SBDVBE-Emergency-Registry-Business-Information">DGS 긴급 등록부</a>, <a href="https://www.dgs.ca.gov/PD-CUF">CUF</a></li>
+<li><a href="https://kotra.or.kr/upload/2026/05/07/BM202605070000095425_0.pdf">KOTRA Shop Korea 공고 (원문 확인)</a></li>
+<li><a href="https://www.govinfo.gov/content/pkg/FR-2026-03-13/pdf/2026-04912.pdf">TAA 기준액 2026</a>, <a href="https://www.acquisition.gov/dfars/225.872-1-general.">DFARS 225.872-1</a></li>
+<li><a href="https://www.pps.go.kr/kor/content.do?key=00714">조달청 G-PASS</a>, <a href="https://www.army.mil/article/284630/pps_and_usfk_acquisition_partners_host_joint_industry_day_in_south_korea">조달청-주한미군 산업의 날</a>, <a href="https://www.mbda.gov/node/50">PACE</a></li>
+<li><a href="https://www.gsa.gov/system/files/541930%20Translation%20and%20Interpretation%20Services%20Ordering%20Guide%20-%20December%202025.pdf">GSA SIN 541930 가이드</a>, <a href="https://www.acquisition.gov/far/subpart-3.4">FAR 3.4</a></li>
+<li><a href="https://www.usaspending.gov/award/CONT_IDV_36C26222D0013_3600">VISN 22 린넨 IDIQ</a>, <a href="https://www.usaspending.gov/award/CONT_AWD_36C26225C0086_3600_-NONE-_-NONE-">로마린다 약국 실사</a></li>
+</ul>
+</div>
+</div>
+<footer><p style="margin-top:24px">v1(11월 9일)은 별도 페이지로 그대로 남아 있습니다. 이 페이지는 공개 자료와 정부 데이터 조회를 바탕으로 한 조사이며, 법률·세무 판단은 전문가 확인이 필요합니다.</p></footer>
+</div>
+</section>
+
+</body>
+</html>
