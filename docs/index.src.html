@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>2027 돈벌이 실행 키트</title>
+<meta name="claude:search" content="2027~2028년에 적은 돈으로 시작할 수 있는 돈벌이 스무 가지를 내 조건에 맞춰 순위로 보여 주는 실행 도구입니다. 말을 많이 하지 않아도 되는 일이 먼저 나오고, 조건을 누르면 붉은 벽돌담에 붙은 전단지의 쪽지 순서가 바뀝니다. 쪽지를 고르면 지금 열린 초보 공고, 4주 할 일 목록, 복사해 쓰는 문자와 제안서, 계산기가 나옵니다. 말 안 해도 되는 일, 부업 추천, 사이드잡 찾기, 창업 체크리스트로도 부를 수 있습니다.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Black+Han+Sans&display=swap">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/pretendard@1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="stylesheet" href="kit.css">
+</head>
+<body>
+
+<header class="wall" id="top">
+  <svg class="bricks" aria-hidden="true" width="100%" height="100%"><defs><pattern id="brick" width="336" height="168" patternUnits="userSpaceOnUse"><!--BRICKS--></pattern></defs><rect width="100%" height="100%" fill="url(#brick)"/></svg>
+  <div class="flyer">
+    <i class="tape left"></i><i class="tape right"></i>
+    <div class="paper">
+      <div class="pitch">
+        <h1>내 조건에 맞는 돈벌이 찾기</h1>
+        <p>맞는 조건을 누르면 순위가 바뀝니다. 아래 쪽지를 뜯으면 지금 열린 공고와 4주 계획, 바로 쓸 글이 나옵니다.</p>
+        <p>말이 적은 일이 먼저 나오게 해 두었습니다. 말하는 일도 괜찮으면 그 조건을 눌러 끄세요.</p>
+        <div class="best" id="best" aria-live="polite"></div>
+      </div>
+      <form class="ask" id="ask">
+        <fieldset><legend>할 수 있는 것</legend><div class="chips" id="skills"></div></fieldset>
+        <fieldset><legend>내 상황</legend><div class="chips" id="situation"></div></fieldset>
+        <fieldset><legend>지금 쓸 수 있는 돈</legend><div class="chips" id="money"></div></fieldset>
+        <button type="button" class="plain" id="reset">조건 모두 지우기</button>
+      </form>
+    </div>
+    <div class="strips" id="strips" role="group" aria-label="순위대로 뜯어 가는 쪽지"></div>
+  </div>
+  <div class="notes">
+    <p class="note" id="rest"></p>
+    <p class="note no"><b>하지 마세요</b> 예측 베팅, 사설 토토, 남의 계좌 자동매매. <a href="#dont">까닭 보기</a></p>
+  </div>
+</header>
+
+<nav class="jump scroll" aria-label="이 페이지의 내용">
+  <a href="#way">고른 길</a><a href="#goal">목표 금액</a><a href="#more">더 찾아본 일</a><a href="#asked">물어본 것 전부</a><a href="#dates">날짜표</a><a href="#tax">세금과 신고</a><a href="#dont">하지 마세요</a><a href="#how">조사 방법</a>
+</nav>
+
+<main>
+<section class="band" id="way">
+  <div class="switch scroll" id="switch" role="group" aria-label="다른 길로 바꾸기"></div>
+  <div id="detail"></div>
+</section>
+
+<section class="band brick" id="goal">
+  <h2>한 달에 얼마를 벌고 싶나요?</h2>
+  <p class="lead">금액을 고르면 길마다 얼마나 일해야 하는지 나옵니다. 월급을 받는 승강기 정비, 해충방제, 제빵은 뺐습니다. 첫해에 할 만한지는 제 판단입니다.</p>
+  <div class="chips goals" id="goals" role="group" aria-label="한 달 목표 금액"></div>
+  <div class="needs" id="needs" aria-live="polite"></div>
+  <p class="aside">한 달 300만 원에 가장 가까운 것은 승강기 정비, 야간 물류센터, 교대 생산직 공고입니다. 당직과 야간, 연장 수당이 들어간 금액이고 처음 일하는 사람이 실제로 받은 돈은 확인하지 못했습니다. 혼자 하는 일에서는 초보가 한 달에 300만 원을 번다는 통계를 찾지 못했습니다. 플랫폼과 프리랜서로 일하는 사람의 한 달 수입은 가운데 값이 100만 원이고, 비용을 빼면 80만 원입니다(<a href="https://www.newsis.com/view/NISX20261201_0003890302">뉴시스 2026-12-01</a>).</p>
+</section>
+
+<section class="band tint" id="more">
+  <h2>말이 적은 일, 더 찾아봤습니다</h2>
+  <p class="lead">순위에는 넣지 않았지만 조건이 맞으면 볼 만한 일입니다.</p>
+  <table class="stack">
+    <thead><tr><th scope="col">하는 일</th><th scope="col">판단</th></tr></thead>
+    <tbody id="morerows"></tbody>
+  </table>
+  <div class="why">
+    <figure>
+      <figcaption><h3>집에서 컴퓨터로 하는 일을 뒤로 뺀 까닭</h3><p>업자 한 명당 쌓인 요청. 숨고에서 2026년 12월 24일에 모은 숫자입니다.</p></figcaption>
+      <div class="demand" id="demand"></div>
+    </figure>
+    <div>
+      <p>말이 적은 일이라고 하면 타이핑이나 썸네일 같은 재택 부업이 먼저 떠오릅니다. 이런 일은 일감보다 하려는 사람이 많습니다. 썸네일은 업자 여섯 명에 요청이 하나꼴이고, 벽걸이TV 설치는 업자 한 명에게 60건이 쌓였습니다.</p>
+      <p>수입이 아니라 경쟁이 얼마나 센지 보는 숫자입니다. 한 사람이 여러 일을 등록할 수 있고, 요청 하나가 업자 여러 명에게 갑니다.</p>
+      <details class="fold"><summary>업자 수와 요청 수 보기</summary>
+        <div class="scroll" tabindex="0" role="group" aria-label="업자 수와 요청 수"><table><thead><tr><th scope="col">일</th><th scope="col">등록한 업자</th><th scope="col">쌓인 요청</th><th scope="col">한 명당</th></tr></thead><tbody id="demandrows"></tbody></table></div>
+      </details>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="asked">
+  <h2>물어본 것 전부, 이번 답</h2>
+  <p class="lead">지난번 답을 원문과 맞춰 본 뒤 고친 것도 함께 적었습니다.</p>
+  <table class="stack">
+    <thead><tr><th scope="col">물어본 것</th><th scope="col">이번 답</th><th scope="col">지난 답에서 바뀐 점</th></tr></thead>
+    <tbody id="askedrows"></tbody>
+  </table>
+</section>
+
+<section class="band tint" id="dates">
+  <h2>2027년과 2028년에 챙길 날</h2>
+  <p class="lead">확정은 이미 정해진 날입니다. 예정과 계획은 정부나 주최하는 쪽이 밝힌 때이고, 예상은 지난 일정으로 짐작한 때입니다.</p>
+  <div class="years" id="years"></div>
+</section>
+
+<section class="band" id="tax">
+  <h2>돈이 들어오기 시작하면</h2>
+  <dl class="tax" id="taxrows"></dl>
+  <p class="src">근거: <a href="https://www.law.go.kr/법령/부가가치세법">부가가치세법</a>, <a href="https://www.law.go.kr/행정규칙/통신판매업신고면제기준에대한고시">통신판매업 신고 면제 고시</a>, <a href="https://www.law.go.kr/법령/조세특례제한법">조세특례제한법 제6조</a>, <a href="https://www.nabo.go.kr/board/file/down.do?fid=33319816">2026년 개정세법 심의 결과 (국회예산정책처)</a></p>
+</section>
+
+<section class="band ink" id="dont">
+  <h2>하지 마세요</h2>
+  <div class="donts" id="donts"></div>
+</section>
+
+<section class="band" id="how">
+  <h2>이렇게 조사했습니다</h2>
+  <div class="two">
+    <div>
+      <p>2026년 12월 25일까지 나온 공고, 통계, 법령, 기사의 원문을 열어 지난 답과 맞춰 봤습니다. 순위는 통계가 정해 준 것이 아닙니다. 돈 내는 사람이 분명한지, 초보도 되는지, 말을 얼마나 해야 하는지, 드는 돈과 첫 수입까지의 시간을 보고 제가 매긴 점수입니다.</p>
+      <p>가격과 모집 상태는 조사한 날의 것이라 바뀔 수 있습니다. 법과 세금 설명은 일반 정보입니다. 돈이 걸린 결정을 하기 전에는 담당 기관에 확인하세요.</p>
+    </div>
+    <div>
+      <h3>끝내 확인하지 못한 것</h3>
+      <ul id="unknown"></ul>
+    </div>
+  </div>
+</section>
+</main>
+
+<script src="subjects.js"></script>
+<script src="routes.js"></script>
+<script src="quiet.js"></script>
+<script src="data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
